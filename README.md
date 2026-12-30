@@ -1,7 +1,5 @@
 # Online Shoppers Purchasing Intention 
 
-Домашнее задание 1
-
 ## Датасет
 
 **Online Shoppers Purchasing Intention** (UCI Machine Learning Repository; Sakar & Kastro, 2018).
